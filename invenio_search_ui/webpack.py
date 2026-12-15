@@ -38,7 +38,7 @@ search_ui = WebpackThemeBundle(
                 "react-searchkit": "^4.0.0",
                 "react-invenio-forms": "^5.0.0",
                 "semantic-ui-css": "^2.5.0",
-                "semantic-ui-react": "^3.0.0-beta.2",
+                "semantic-ui-react": "npm:react-fomantic-ui@^3.0.0",
                 "i18next": "^20.3.0",
                 "i18next-browser-languagedetector": "^6.1.0",
                 "react-i18next": "^11.11.0",
